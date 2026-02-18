@@ -1,0 +1,7 @@
+{
+  "name": "task-clarifier",
+  "version": "1.0.0",
+  "description": "Interactive multi-turn task clarification system that helps users define goals, requirements, and constraints through progressive questioning before planning and building",
+  "categories": ["planning", "requirements", "clarification", "interactive"],
+  "tools": ["AskUserQuestion", "metadata", "context"]
+}
